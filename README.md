@@ -16,7 +16,7 @@ B.S. Computer Science student at **Lewis University** (Expected Dec. 2027, 4.0 G
 - Includes bi-directional email ticketing with 23 automated `node:test` unit tests, IAM-authenticated DOCX-to-PDF conversion, passwordless auth + RBAC, GitHub Org branch protection, and GitHub Actions CI/CD.
 - Piloted with ~10 faculty; planned rollout to 43 professors across 216 course offerings.
 
-### [Classroom Scheduling System (v1 Snapshot)](https://github.com/NCHS-Software-Engineering/CSS/tree/ff3f435) *(Dec. 2023 – May 2024)*
+### [Classroom Scheduling System](https://github.com/NCHS-Software-Engineering/CSS) *(Dec. 2023 – May 2024)*
 **Full-Stack Engineer** (4-person Scrum team · original commits under `@UnityUser525`)
 - Multi-room scheduling web portal and Raspberry Pi display system built with **React, Material UI, Node.js, Express, WebSockets (`ws`), `node-schedule`, JSON persistence, and Google OAuth / MySQL allowlist**.
 - Deployed across 3+ classrooms for live period timers, teacher notes, and hourly `api.weather.gov` updates. A successor team later adopted the repository and rewrote `main` in Next.js/Supabase—the link above points directly to our May 2024 v1 release.
